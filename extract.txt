@@ -1,0 +1,1 @@
+Automated script to fetch the chart, extract dates and exact revenue values, and post the required JSON payload to report.json on GitHub.
